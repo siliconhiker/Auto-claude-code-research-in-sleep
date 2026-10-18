@@ -37,7 +37,7 @@ Shared references:
 - **COMPACT = false** — When `true`, generate compact summary files for short-context models and session recovery. Writes `idea-stage/IDEA_CANDIDATES.md` (top 3-5 ideas only) at the end of this workflow. Downstream skills read this instead of the full `idea-stage/IDEA_REPORT.md`.
 - **RENDER_HTML = true** — When `true` (default), auto-render `idea-stage/IDEA_REPORT.md` to HTML at workflow end via `/render-html`. Uses `--no-review` (the source MD already went through novelty-check and cross-model review in Phases 3-4). Set `false` to skip, or pass `— render html: false`.
 - **RESUMABLE = true** — Record stage evidence under `.aris/runs/<run_id>.json` and require a deterministic evidence gate before declaring the final report complete.
-- **REF_PAPER** — Pass the paper reference directly as `$ARGUMENTS` (arXiv URL/ID, DOI, or local `.pdf` path); `/research-lit` detects mode 3 automatically, reads the complete paper, and writes `idea-stage/REF_PAPER_SUMMARY.md` before the literature search. Combine with `base repo` for "improve this paper with this codebase" workflows.
+- **REF_PAPER** — Pass the paper reference directly as `$ARGUMENTS` (arXiv URL/ID, DOI, or local `.pdf` path); `/research-lit` detects mode 3 automatically, reads the complete paper, and writes `idea-stage/REF_PAPER_SUMMARY.md` before the literature search.
 
 > 💡 These are defaults. Override by telling the skill, e.g., `/idea-discovery "topic" — auto proceed: false`, `/idea-discovery "https://arxiv.org/abs/2406.04329"` (reference paper as SOTA baseline; mutually exclusive with topic), or `/idea-discovery "topic" — compact: true`.
 

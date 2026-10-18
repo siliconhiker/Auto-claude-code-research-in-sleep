@@ -185,6 +185,7 @@ def transform_body(text: str, r: Reviewer) -> str:
         text = text.replace(f"Send the full paper text to {model} xhigh:", f"Send the full paper text to {r.name} through `{r.bridge}`:")
         text = text.replace(f"Send the complete outline to {model} xhigh for feedback:", f"Send the complete outline to {r.name} for feedback:")
         text = text.replace(f"{model} xhigh", f"{r.name} review")
+        text = text.replace(f"{model} ultra", f"{r.name} review")
         text = text.replace(f"{model} responses", f"{r.name} reviewer responses")
     text = text.replace("Call REVIEWER_MODEL via `spawn_agent` (`spawn_agent`) with xhigh reasoning:", f"Call REVIEWER_MODEL via `{r.start}` with high-rigor review:")
     text = text.replace("Send a detailed prompt with xhigh reasoning:", "Send a detailed prompt with high-rigor review:")
