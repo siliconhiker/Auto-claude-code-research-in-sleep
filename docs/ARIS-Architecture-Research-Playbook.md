@@ -1,4 +1,4 @@
-[GitHub 原文](https://github.com/BeenLi/Auto-claude-code-research-in-sleep/blob/myMain/docs/ARIS-Architecture-Research-Playbook.md)
+[GitHub 原文](https://github.com/siliconhiker/Auto-claude-code-research-in-sleep/blob/myMain/docs/ARIS-Architecture-Research-Playbook.md)
 本文档把当前仓库的 ARIS 工作流展开到 skill、reviewer、状态文件和中间产物级别。
 ## 0.1 总览
 **Workflow 1 -- Idea Discovery** (`/idea-discovery "topic"`): `research-lit` -> `idea-creator` -> `novelty-check` -> `research-review` -> `research-refine-pipeline`
